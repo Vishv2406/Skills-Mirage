@@ -1,0 +1,296 @@
+2026-03-07 08:21:46.283 | INFO     | __main__:step_setup_db:52 - 📦 Step 0: Setting up database...
+2026-03-07 08:21:46.801 | SUCCESS  | __main__:step_setup_db:56 -   ✅ Database ready
+2026-03-07 08:21:46.802 | INFO     | __main__:step_scrape_naukri:64 - 🔍 Step 1: Scraping Naukri...
+2026-03-07 08:21:53.642 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:107 - 🔍 Scraping Naukri for city: Mumbai
+2026-03-07 08:21:55.391 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:128 -   ❌ Failed for Mumbai: Monthly usage hard limit exceeded
+2026-03-07 08:21:55.392 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:107 - 🔍 Scraping Naukri for city: Delhi
+2026-03-07 08:21:55.644 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:128 -   ❌ Failed for Delhi: Monthly usage hard limit exceeded
+2026-03-07 08:21:55.645 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:107 - 🔍 Scraping Naukri for city: Bangalore
+2026-03-07 08:21:55.961 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:128 -   ❌ Failed for Bangalore: Monthly usage hard limit exceeded
+2026-03-07 08:21:55.962 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:107 - 🔍 Scraping Naukri for city: Hyderabad
+2026-03-07 08:21:56.214 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:128 -   ❌ Failed for Hyderabad: Monthly usage hard limit exceeded
+2026-03-07 08:21:56.215 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:107 - 🔍 Scraping Naukri for city: Chennai
+2026-03-07 08:21:56.482 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:128 -   ❌ Failed for Chennai: Monthly usage hard limit exceeded
+2026-03-07 08:21:56.483 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:107 - 🔍 Scraping Naukri for city: Pune
+2026-03-07 08:21:56.816 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:128 -   ❌ Failed for Pune: Monthly usage hard limit exceeded
+2026-03-07 08:21:56.821 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:107 - 🔍 Scraping Naukri for city: Kolkata
+2026-03-07 08:21:57.213 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:128 -   ❌ Failed for Kolkata: Monthly usage hard limit exceeded
+2026-03-07 08:21:57.218 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:107 - 🔍 Scraping Naukri for city: Ahmedabad
+2026-03-07 08:21:58.109 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:128 -   ❌ Failed for Ahmedabad: Monthly usage hard limit exceeded
+2026-03-07 08:21:58.115 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:107 - 🔍 Scraping Naukri for city: Jaipur
+2026-03-07 08:21:58.364 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:128 -   ❌ Failed for Jaipur: Monthly usage hard limit exceeded
+2026-03-07 08:21:58.365 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:107 - 🔍 Scraping Naukri for city: Indore
+2026-03-07 08:21:58.633 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:128 -   ❌ Failed for Indore: Monthly usage hard limit exceeded
+2026-03-07 08:21:58.634 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:107 - 🔍 Scraping Naukri for city: Nagpur
+2026-03-07 08:21:58.888 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:128 -   ❌ Failed for Nagpur: Monthly usage hard limit exceeded
+2026-03-07 08:21:58.889 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:107 - 🔍 Scraping Naukri for city: Surat
+2026-03-07 08:21:59.143 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:128 -   ❌ Failed for Surat: Monthly usage hard limit exceeded
+2026-03-07 08:21:59.143 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:107 - 🔍 Scraping Naukri for city: Lucknow
+2026-03-07 08:21:59.422 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:128 -   ❌ Failed for Lucknow: Monthly usage hard limit exceeded
+2026-03-07 08:21:59.423 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:107 - 🔍 Scraping Naukri for city: Bhopal
+2026-03-07 08:21:59.682 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:128 -   ❌ Failed for Bhopal: Monthly usage hard limit exceeded
+2026-03-07 08:21:59.682 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:107 - 🔍 Scraping Naukri for city: Patna
+2026-03-07 08:21:59.942 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:128 -   ❌ Failed for Patna: Monthly usage hard limit exceeded
+2026-03-07 08:21:59.942 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:107 - 🔍 Scraping Naukri for city: Coimbatore
+2026-03-07 08:22:00.197 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:128 -   ❌ Failed for Coimbatore: Monthly usage hard limit exceeded
+2026-03-07 08:22:00.197 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:107 - 🔍 Scraping Naukri for city: Vadodara
+2026-03-07 08:22:00.498 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:128 -   ❌ Failed for Vadodara: Monthly usage hard limit exceeded
+2026-03-07 08:22:00.498 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:107 - 🔍 Scraping Naukri for city: Kochi
+2026-03-07 08:22:00.749 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:128 -   ❌ Failed for Kochi: Monthly usage hard limit exceeded
+2026-03-07 08:22:00.750 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:107 - 🔍 Scraping Naukri for city: Chandigarh
+2026-03-07 08:22:01.005 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:128 -   ❌ Failed for Chandigarh: Monthly usage hard limit exceeded
+2026-03-07 08:22:01.006 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:107 - 🔍 Scraping Naukri for city: Visakhapatnam
+2026-03-07 08:22:01.258 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:128 -   ❌ Failed for Visakhapatnam: Monthly usage hard limit exceeded
+2026-03-07 08:22:01.259 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:130 - 
+📊 Total jobs scraped via Apify: 0
+2026-03-07 08:22:01.260 | WARNING  | __main__:step_scrape_naukri:81 -   ⚠️  No Naukri jobs scraped (check Apify token)
+2026-03-07 08:22:01.260 | INFO     | __main__:step_scrape_linkedin:91 - 🔍 Step 2: Scraping LinkedIn...
+2026-03-07 08:22:01.275 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'BPO' in Mumbai
+2026-03-07 08:22:02.295 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ BPO in Mumbai: Monthly usage hard limit exceeded
+2026-03-07 08:22:02.296 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'customer support' in Mumbai
+2026-03-07 08:22:02.557 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ customer support in Mumbai: Monthly usage hard limit exceeded
+2026-03-07 08:22:02.558 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'data analyst' in Mumbai
+2026-03-07 08:22:02.826 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ data analyst in Mumbai: Monthly usage hard limit exceeded
+2026-03-07 08:22:02.827 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'software developer' in Mumbai
+2026-03-07 08:22:03.101 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ software developer in Mumbai: Monthly usage hard limit exceeded
+2026-03-07 08:22:03.101 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'digital marketing' in Mumbai
+2026-03-07 08:22:03.411 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ digital marketing in Mumbai: Monthly usage hard limit exceeded
+2026-03-07 08:22:03.412 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'content writer' in Mumbai
+2026-03-07 08:22:03.688 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ content writer in Mumbai: Monthly usage hard limit exceeded
+2026-03-07 08:22:03.688 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'HR executive' in Mumbai
+2026-03-07 08:22:04.050 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ HR executive in Mumbai: Monthly usage hard limit exceeded
+2026-03-07 08:22:04.064 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'BPO' in Delhi
+2026-03-07 08:22:04.527 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ BPO in Delhi: Monthly usage hard limit exceeded
+2026-03-07 08:22:04.535 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'customer support' in Delhi
+2026-03-07 08:22:04.877 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ customer support in Delhi: Monthly usage hard limit exceeded
+2026-03-07 08:22:04.885 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'data analyst' in Delhi
+2026-03-07 08:22:05.233 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ data analyst in Delhi: Monthly usage hard limit exceeded
+2026-03-07 08:22:05.234 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'software developer' in Delhi
+2026-03-07 08:22:05.496 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ software developer in Delhi: Monthly usage hard limit exceeded
+2026-03-07 08:22:05.528 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'digital marketing' in Delhi
+2026-03-07 08:22:05.794 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ digital marketing in Delhi: Monthly usage hard limit exceeded
+2026-03-07 08:22:05.795 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'content writer' in Delhi
+2026-03-07 08:22:06.068 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ content writer in Delhi: Monthly usage hard limit exceeded
+2026-03-07 08:22:06.068 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'HR executive' in Delhi
+2026-03-07 08:22:06.327 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ HR executive in Delhi: Monthly usage hard limit exceeded
+2026-03-07 08:22:06.328 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'BPO' in Bangalore
+2026-03-07 08:22:06.591 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ BPO in Bangalore: Monthly usage hard limit exceeded
+2026-03-07 08:22:06.592 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'customer support' in Bangalore
+2026-03-07 08:22:06.855 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ customer support in Bangalore: Monthly usage hard limit exceeded
+2026-03-07 08:22:06.856 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'data analyst' in Bangalore
+2026-03-07 08:22:07.115 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ data analyst in Bangalore: Monthly usage hard limit exceeded
+2026-03-07 08:22:07.115 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'software developer' in Bangalore
+2026-03-07 08:22:07.373 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ software developer in Bangalore: Monthly usage hard limit exceeded
+2026-03-07 08:22:07.374 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'digital marketing' in Bangalore
+2026-03-07 08:22:07.669 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ digital marketing in Bangalore: Monthly usage hard limit exceeded
+2026-03-07 08:22:07.670 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'content writer' in Bangalore
+2026-03-07 08:22:07.929 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ content writer in Bangalore: Monthly usage hard limit exceeded
+2026-03-07 08:22:07.930 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'HR executive' in Bangalore
+2026-03-07 08:22:08.191 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ HR executive in Bangalore: Monthly usage hard limit exceeded
+2026-03-07 08:22:08.192 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'BPO' in Hyderabad
+2026-03-07 08:22:08.467 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ BPO in Hyderabad: Monthly usage hard limit exceeded
+2026-03-07 08:22:08.468 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'customer support' in Hyderabad
+2026-03-07 08:22:08.736 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ customer support in Hyderabad: Monthly usage hard limit exceeded
+2026-03-07 08:22:08.737 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'data analyst' in Hyderabad
+2026-03-07 08:22:08.996 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ data analyst in Hyderabad: Monthly usage hard limit exceeded
+2026-03-07 08:22:08.997 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'software developer' in Hyderabad
+2026-03-07 08:22:09.256 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ software developer in Hyderabad: Monthly usage hard limit exceeded
+2026-03-07 08:22:09.257 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'digital marketing' in Hyderabad
+2026-03-07 08:22:09.519 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ digital marketing in Hyderabad: Monthly usage hard limit exceeded
+2026-03-07 08:22:09.519 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'content writer' in Hyderabad
+2026-03-07 08:22:09.794 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ content writer in Hyderabad: Monthly usage hard limit exceeded
+2026-03-07 08:22:09.794 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'HR executive' in Hyderabad
+2026-03-07 08:22:10.061 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ HR executive in Hyderabad: Monthly usage hard limit exceeded
+2026-03-07 08:22:10.062 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'BPO' in Chennai
+2026-03-07 08:22:10.320 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ BPO in Chennai: Monthly usage hard limit exceeded
+2026-03-07 08:22:10.321 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'customer support' in Chennai
+2026-03-07 08:22:10.581 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ customer support in Chennai: Monthly usage hard limit exceeded
+2026-03-07 08:22:10.582 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'data analyst' in Chennai
+2026-03-07 08:22:10.842 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ data analyst in Chennai: Monthly usage hard limit exceeded
+2026-03-07 08:22:10.843 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'software developer' in Chennai
+2026-03-07 08:22:11.181 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ software developer in Chennai: Monthly usage hard limit exceeded
+2026-03-07 08:22:11.193 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'digital marketing' in Chennai
+2026-03-07 08:22:11.591 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ digital marketing in Chennai: Monthly usage hard limit exceeded
+2026-03-07 08:22:11.597 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'content writer' in Chennai
+2026-03-07 08:22:11.896 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ content writer in Chennai: Monthly usage hard limit exceeded
+2026-03-07 08:22:11.915 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'HR executive' in Chennai
+2026-03-07 08:22:12.271 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ HR executive in Chennai: Monthly usage hard limit exceeded
+2026-03-07 08:22:12.275 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'BPO' in Pune
+2026-03-07 08:22:12.535 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ BPO in Pune: Monthly usage hard limit exceeded
+2026-03-07 08:22:12.536 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'customer support' in Pune
+2026-03-07 08:22:12.797 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ customer support in Pune: Monthly usage hard limit exceeded
+2026-03-07 08:22:12.798 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'data analyst' in Pune
+2026-03-07 08:22:13.066 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ data analyst in Pune: Monthly usage hard limit exceeded
+2026-03-07 08:22:13.067 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'software developer' in Pune
+2026-03-07 08:22:13.328 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ software developer in Pune: Monthly usage hard limit exceeded
+2026-03-07 08:22:13.328 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'digital marketing' in Pune
+2026-03-07 08:22:13.587 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ digital marketing in Pune: Monthly usage hard limit exceeded
+2026-03-07 08:22:13.588 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'content writer' in Pune
+2026-03-07 08:22:13.846 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ content writer in Pune: Monthly usage hard limit exceeded
+2026-03-07 08:22:13.847 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'HR executive' in Pune
+2026-03-07 08:22:14.110 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ HR executive in Pune: Monthly usage hard limit exceeded
+2026-03-07 08:22:14.111 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'BPO' in Kolkata
+2026-03-07 08:22:14.372 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ BPO in Kolkata: Monthly usage hard limit exceeded
+2026-03-07 08:22:14.373 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'customer support' in Kolkata
+2026-03-07 08:22:14.631 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ customer support in Kolkata: Monthly usage hard limit exceeded
+2026-03-07 08:22:14.632 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'data analyst' in Kolkata
+2026-03-07 08:22:14.895 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ data analyst in Kolkata: Monthly usage hard limit exceeded
+2026-03-07 08:22:14.896 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'software developer' in Kolkata
+2026-03-07 08:22:15.158 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ software developer in Kolkata: Monthly usage hard limit exceeded
+2026-03-07 08:22:15.158 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'digital marketing' in Kolkata
+2026-03-07 08:22:15.541 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ digital marketing in Kolkata: Monthly usage hard limit exceeded
+2026-03-07 08:22:15.559 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'content writer' in Kolkata
+2026-03-07 08:22:15.887 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ content writer in Kolkata: Monthly usage hard limit exceeded
+2026-03-07 08:22:15.903 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'HR executive' in Kolkata
+2026-03-07 08:22:16.372 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ HR executive in Kolkata: Monthly usage hard limit exceeded
+2026-03-07 08:22:16.422 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'BPO' in Ahmedabad
+2026-03-07 08:22:16.776 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ BPO in Ahmedabad: Monthly usage hard limit exceeded
+2026-03-07 08:22:16.777 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'customer support' in Ahmedabad
+2026-03-07 08:22:17.037 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ customer support in Ahmedabad: Monthly usage hard limit exceeded
+2026-03-07 08:22:17.038 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'data analyst' in Ahmedabad
+2026-03-07 08:22:17.450 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ data analyst in Ahmedabad: Monthly usage hard limit exceeded
+2026-03-07 08:22:17.451 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'software developer' in Ahmedabad
+2026-03-07 08:22:17.747 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ software developer in Ahmedabad: Monthly usage hard limit exceeded
+2026-03-07 08:22:17.748 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'digital marketing' in Ahmedabad
+2026-03-07 08:22:18.025 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ digital marketing in Ahmedabad: Monthly usage hard limit exceeded
+2026-03-07 08:22:18.026 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'content writer' in Ahmedabad
+2026-03-07 08:22:18.325 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ content writer in Ahmedabad: Monthly usage hard limit exceeded
+2026-03-07 08:22:18.325 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'HR executive' in Ahmedabad
+2026-03-07 08:22:18.626 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ HR executive in Ahmedabad: Monthly usage hard limit exceeded
+2026-03-07 08:22:18.627 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'BPO' in Jaipur
+2026-03-07 08:22:18.923 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ BPO in Jaipur: Monthly usage hard limit exceeded
+2026-03-07 08:22:18.923 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'customer support' in Jaipur
+2026-03-07 08:22:19.483 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ customer support in Jaipur: Monthly usage hard limit exceeded
+2026-03-07 08:22:19.483 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'data analyst' in Jaipur
+2026-03-07 08:22:19.765 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ data analyst in Jaipur: Monthly usage hard limit exceeded
+2026-03-07 08:22:19.766 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'software developer' in Jaipur
+2026-03-07 08:22:20.038 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ software developer in Jaipur: Monthly usage hard limit exceeded
+2026-03-07 08:22:20.038 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'digital marketing' in Jaipur
+2026-03-07 08:22:20.431 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ digital marketing in Jaipur: Monthly usage hard limit exceeded
+2026-03-07 08:22:20.432 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'content writer' in Jaipur
+2026-03-07 08:22:20.714 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ content writer in Jaipur: Monthly usage hard limit exceeded
+2026-03-07 08:22:20.714 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'HR executive' in Jaipur
+2026-03-07 08:22:20.973 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ HR executive in Jaipur: Monthly usage hard limit exceeded
+2026-03-07 08:22:20.973 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'BPO' in Indore
+2026-03-07 08:22:21.241 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ BPO in Indore: Monthly usage hard limit exceeded
+2026-03-07 08:22:21.242 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'customer support' in Indore
+2026-03-07 08:22:21.503 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ customer support in Indore: Monthly usage hard limit exceeded
+2026-03-07 08:22:21.504 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'data analyst' in Indore
+2026-03-07 08:22:21.796 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ data analyst in Indore: Monthly usage hard limit exceeded
+2026-03-07 08:22:21.797 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'software developer' in Indore
+2026-03-07 08:22:22.134 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ software developer in Indore: Monthly usage hard limit exceeded
+2026-03-07 08:22:22.141 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'digital marketing' in Indore
+2026-03-07 08:22:22.467 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ digital marketing in Indore: Monthly usage hard limit exceeded
+2026-03-07 08:22:22.485 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'content writer' in Indore
+2026-03-07 08:22:22.865 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ content writer in Indore: Monthly usage hard limit exceeded
+2026-03-07 08:22:22.873 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:86 - 🔍 LinkedIn: 'HR executive' in Indore
+2026-03-07 08:22:23.249 | ERROR    | scrapers.linkedin_scraper:scrape_linkedin_apify:108 -   ❌ HR executive in Indore: Monthly usage hard limit exceeded
+2026-03-07 08:22:23.269 | INFO     | scrapers.linkedin_scraper:scrape_linkedin_apify:110 - 
+📊 Total LinkedIn jobs: 0
+2026-03-07 08:22:23.283 | WARNING  | __main__:step_scrape_linkedin:106 -   ⚠️  No LinkedIn jobs (check Apify token)
+2026-03-07 08:22:23.304 | INFO     | __main__:step_compute_vulnerability_index:153 - 🧮 Step 4: Computing Vulnerability Index...
+2026-03-07 08:23:01.011 | SUCCESS  | __main__:step_compute_vulnerability_index:285 -   ✅ Vulnerability Index: 62 category×city scores computed
+2026-03-07 08:23:01.011 | INFO     | __main__:step_compute_skill_snapshots:297 - 📊 Step 5: Computing skill snapshots...
+2026-03-07 08:23:03.458 | SUCCESS  | __main__:step_compute_skill_snapshots:348 -   ✅ Skill snapshots: 723 skill×city records saved
+2026-03-07 08:40:33.640 | INFO     | __main__:step_setup_db:52 - 📦 Step 0: Setting up database...
+2026-03-07 08:40:34.113 | SUCCESS  | __main__:step_setup_db:56 -   ✅ Database ready
+2026-03-07 08:40:34.114 | INFO     | __main__:step_scrape_naukri:64 - 🔍 Step 1: Scraping Naukri...
+2026-03-07 08:40:34.276 | ERROR    | __main__:step_scrape_naukri:85 -   ❌ Naukri step failed: cannot import name 'save_jobs_to_db' from 'scrapers.naukri_scraper' (C:\Users\Diya\Desktop\Skills mirage\scrapers\naukri_scraper.py)
+2026-03-07 08:40:34.277 | INFO     | __main__:step_scrape_linkedin:91 - 🔍 Step 2: Scraping LinkedIn...
+2026-03-07 08:40:34.297 | ERROR    | __main__:step_scrape_linkedin:110 -   ❌ LinkedIn step failed: cannot import name 'save_jobs_to_db' from 'scrapers.linkedin_scraper' (C:\Users\Diya\Desktop\Skills mirage\scrapers\linkedin_scraper.py)
+2026-03-07 08:40:34.298 | INFO     | __main__:step_compute_vulnerability_index:153 - 🧮 Step 4: Computing Vulnerability Index...
+2026-03-07 08:41:12.562 | SUCCESS  | __main__:step_compute_vulnerability_index:285 -   ✅ Vulnerability Index: 62 category×city scores computed
+2026-03-07 08:41:12.563 | INFO     | __main__:step_compute_skill_snapshots:297 - 📊 Step 5: Computing skill snapshots...
+2026-03-07 08:41:16.894 | SUCCESS  | __main__:step_compute_skill_snapshots:348 -   ✅ Skill snapshots: 723 skill×city records saved
+2026-03-07 08:42:24.128 | INFO     | __main__:step_setup_db:52 - 📦 Step 0: Setting up database...
+2026-03-07 08:42:24.544 | SUCCESS  | __main__:step_setup_db:56 -   ✅ Database ready
+2026-03-07 08:42:24.545 | INFO     | __main__:step_scrape_naukri:64 - 🔍 Step 1: Scraping Naukri...
+2026-03-07 08:42:24.694 | ERROR    | __main__:step_scrape_naukri:85 -   ❌ Naukri step failed: cannot import name 'save_jobs_to_json' from 'scrapers.naukri_scraper' (C:\Users\Diya\Desktop\Skills mirage\scrapers\naukri_scraper.py)
+2026-03-07 08:42:24.694 | INFO     | __main__:step_scrape_linkedin:91 - 🔍 Step 2: Scraping LinkedIn...
+2026-03-07 08:42:24.723 | ERROR    | __main__:step_scrape_linkedin:110 -   ❌ LinkedIn step failed: cannot import name 'save_jobs_to_json' from 'scrapers.linkedin_scraper' (C:\Users\Diya\Desktop\Skills mirage\scrapers\linkedin_scraper.py)
+2026-03-07 08:42:24.724 | INFO     | __main__:step_compute_vulnerability_index:153 - 🧮 Step 4: Computing Vulnerability Index...
+2026-03-07 08:43:06.354 | SUCCESS  | __main__:step_compute_vulnerability_index:285 -   ✅ Vulnerability Index: 62 category×city scores computed
+2026-03-07 08:43:06.354 | INFO     | __main__:step_compute_skill_snapshots:297 - 📊 Step 5: Computing skill snapshots...
+2026-03-07 08:43:08.724 | SUCCESS  | __main__:step_compute_skill_snapshots:348 -   ✅ Skill snapshots: 723 skill×city records saved
+2026-03-07 08:59:26.251 | INFO     | __main__:step_setup_db:52 - 📦 Step 0: Setting up database...
+2026-03-07 08:59:26.684 | SUCCESS  | __main__:step_setup_db:56 -   ✅ Database ready
+2026-03-07 08:59:26.685 | INFO     | __main__:step_scrape_naukri:64 - 🔍 Step 1: Scraping Naukri...
+2026-03-07 08:59:26.850 | ERROR    | __main__:step_scrape_naukri:85 -   ❌ Naukri step failed: cannot import name 'save_jobs_to_json' from 'scrapers.naukri_scraper' (C:\Users\Diya\Desktop\Skills mirage\scrapers\naukri_scraper.py)
+2026-03-07 08:59:26.851 | INFO     | __main__:step_scrape_linkedin:91 - 🔍 Step 2: Scraping LinkedIn...
+2026-03-07 08:59:26.873 | ERROR    | __main__:step_scrape_linkedin:110 -   ❌ LinkedIn step failed: cannot import name 'save_jobs_to_json' from 'scrapers.linkedin_scraper' (C:\Users\Diya\Desktop\Skills mirage\scrapers\linkedin_scraper.py)
+2026-03-07 08:59:26.873 | INFO     | __main__:step_compute_vulnerability_index:153 - 🧮 Step 4: Computing Vulnerability Index...
+2026-03-07 09:00:23.350 | SUCCESS  | __main__:step_compute_vulnerability_index:285 -   ✅ Vulnerability Index: 62 category×city scores computed
+2026-03-07 09:00:23.351 | INFO     | __main__:step_compute_skill_snapshots:297 - 📊 Step 5: Computing skill snapshots...
+2026-03-07 09:00:24.688 | SUCCESS  | __main__:step_compute_skill_snapshots:348 -   ✅ Skill snapshots: 723 skill×city records saved
+2026-03-07 09:04:52.447 | INFO     | __main__:step_setup_db:35 - 📦 Step 0: Setting up database...
+2026-03-07 09:04:52.881 | SUCCESS  | __main__:step_setup_db:40 -   ✅ Database ready
+2026-03-07 09:04:52.882 | INFO     | __main__:step_scrape_naukri:49 - 🔍 Step 1: Scraping Naukri...
+2026-03-07 09:04:53.005 | ERROR    | __main__:step_scrape_naukri:84 - ❌ Naukri step failed: scrape_naukri_apify() got an unexpected keyword argument 'max_results_per_city'
+2026-03-07 09:04:53.005 | INFO     | __main__:step_compute_vulnerability_index:136 - 🧮 Step 3: Computing Vulnerability Index...
+2026-03-07 09:04:53.714 | SUCCESS  | __main__:step_compute_vulnerability_index:155 -   ✅ Vulnerability Index computed from 30630 jobs
+2026-03-07 09:04:53.751 | INFO     | __main__:step_compute_skill_snapshots:173 - 📊 Step 4: Computing skill snapshots...
+2026-03-07 09:04:54.704 | SUCCESS  | __main__:step_compute_skill_snapshots:213 -   ✅ 46 skill snapshots saved
+2026-03-07 09:06:30.856 | INFO     | __main__:step_setup_db:35 - 📦 Step 0: Setting up database...
+2026-03-07 09:06:31.261 | SUCCESS  | __main__:step_setup_db:40 -   ✅ Database ready
+2026-03-07 09:06:31.261 | INFO     | __main__:step_scrape_naukri:49 - 🔍 Step 1: Scraping Naukri...
+2026-03-07 09:06:31.383 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:28 - 🔍 Scraping Naukri for city: Mumbai
+2026-03-07 09:06:34.369 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:54 -    ❌ Failed for Mumbai: 'data'
+2026-03-07 09:06:34.370 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:28 - 🔍 Scraping Naukri for city: Delhi
+2026-03-07 09:06:36.312 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:54 -    ❌ Failed for Delhi: 'data'
+2026-03-07 09:06:36.313 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:28 - 🔍 Scraping Naukri for city: Bangalore
+2026-03-07 09:06:37.921 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:54 -    ❌ Failed for Bangalore: 'data'
+2026-03-07 09:06:37.922 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:28 - 🔍 Scraping Naukri for city: Pune
+2026-03-07 09:06:40.822 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:54 -    ❌ Failed for Pune: 'data'
+2026-03-07 09:06:40.822 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:56 - 
+📊 Total jobs scraped via Apify: 0
+2026-03-07 09:06:40.824 | WARNING  | __main__:step_scrape_naukri:79 - ⚠️ No Naukri jobs scraped
+2026-03-07 09:06:40.824 | INFO     | __main__:step_compute_vulnerability_index:136 - 🧮 Step 3: Computing Vulnerability Index...
+2026-03-07 09:06:42.888 | SUCCESS  | __main__:step_compute_vulnerability_index:155 -   ✅ Vulnerability Index computed from 30630 jobs
+2026-03-07 09:06:42.921 | INFO     | __main__:step_compute_skill_snapshots:173 - 📊 Step 4: Computing skill snapshots...
+2026-03-07 09:06:43.767 | SUCCESS  | __main__:step_compute_skill_snapshots:213 -   ✅ 46 skill snapshots saved
+2026-03-07 09:08:14.755 | INFO     | __main__:step_setup_db:35 - 📦 Step 0: Setting up database...
+2026-03-07 09:08:16.556 | SUCCESS  | __main__:step_setup_db:40 -   ✅ Database ready
+2026-03-07 09:08:16.557 | INFO     | __main__:step_scrape_naukri:49 - 🔍 Step 1: Scraping Naukri...
+2026-03-07 09:08:16.709 | ERROR    | __main__:step_scrape_naukri:84 - ❌ Naukri step failed: cannot import name 'save_jobs_to_db' from 'scrapers.naukri_scraper' (C:\Users\Diya\Desktop\Skills mirage\scrapers\naukri_scraper.py)
+2026-03-07 09:08:16.710 | INFO     | __main__:step_compute_vulnerability_index:136 - 🧮 Step 3: Computing Vulnerability Index...
+2026-03-07 09:08:17.416 | SUCCESS  | __main__:step_compute_vulnerability_index:155 -   ✅ Vulnerability Index computed from 30630 jobs
+2026-03-07 09:08:17.450 | INFO     | __main__:step_compute_skill_snapshots:173 - 📊 Step 4: Computing skill snapshots...
+2026-03-07 09:08:18.365 | SUCCESS  | __main__:step_compute_skill_snapshots:213 -   ✅ 46 skill snapshots saved
+2026-03-07 09:09:45.717 | INFO     | __main__:step_setup_db:35 - 📦 Step 0: Setting up database...
+2026-03-07 09:09:46.158 | SUCCESS  | __main__:step_setup_db:40 -   ✅ Database ready
+2026-03-07 09:09:46.159 | INFO     | __main__:step_scrape_naukri:49 - 🔍 Step 1: Scraping Naukri...
+2026-03-07 09:09:46.302 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:34 - 🔍 Scraping Naukri for city: Mumbai
+2026-03-07 09:09:48.290 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:47 - ❌ Apify error response: {'error': {'type': 'page-not-found', 'message': 'We have bad news: there is no API endpoint at this URL. Did you specify it correctly?'}}
+2026-03-07 09:09:48.291 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:34 - 🔍 Scraping Naukri for city: Delhi
+2026-03-07 09:09:51.554 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:47 - ❌ Apify error response: {'error': {'type': 'page-not-found', 'message': 'We have bad news: there is no API endpoint at this URL. Did you specify it correctly?'}}
+2026-03-07 09:09:51.555 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:34 - 🔍 Scraping Naukri for city: Bangalore
+2026-03-07 09:09:56.408 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:47 - ❌ Apify error response: {'error': {'type': 'page-not-found', 'message': 'We have bad news: there is no API endpoint at this URL. Did you specify it correctly?'}}
+2026-03-07 09:09:56.424 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:34 - 🔍 Scraping Naukri for city: Pune
+2026-03-07 09:10:00.412 | ERROR    | scrapers.naukri_scraper:scrape_naukri_apify:47 - ❌ Apify error response: {'error': {'type': 'page-not-found', 'message': 'We have bad news: there is no API endpoint at this URL. Did you specify it correctly?'}}
+2026-03-07 09:10:00.413 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:80 - 
+📊 Total jobs scraped: 0
+2026-03-07 09:10:00.415 | WARNING  | __main__:step_scrape_naukri:79 - ⚠️ No Naukri jobs scraped
+2026-03-07 09:10:00.415 | INFO     | __main__:step_compute_vulnerability_index:136 - 🧮 Step 3: Computing Vulnerability Index...
+2026-03-07 09:10:02.722 | SUCCESS  | __main__:step_compute_vulnerability_index:155 -   ✅ Vulnerability Index computed from 30630 jobs
+2026-03-07 09:10:02.755 | INFO     | __main__:step_compute_skill_snapshots:173 - 📊 Step 4: Computing skill snapshots...
+2026-03-07 09:10:05.100 | SUCCESS  | __main__:step_compute_skill_snapshots:213 -   ✅ 46 skill snapshots saved
+2026-03-07 09:11:32.444 | INFO     | __main__:step_setup_db:35 - 📦 Step 0: Setting up database...
+2026-03-07 09:11:32.875 | SUCCESS  | __main__:step_setup_db:40 -   ✅ Database ready
+2026-03-07 09:11:32.876 | INFO     | __main__:step_scrape_naukri:49 - 🔍 Step 1: Scraping Naukri...
+2026-03-07 09:11:33.051 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:28 - 🔍 Scraping Naukri for city: Mumbai
+2026-03-07 09:11:47.851 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:66 -    ✅ 100 jobs collected
+2026-03-07 09:11:47.852 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:28 - 🔍 Scraping Naukri for city: Delhi
+2026-03-07 09:12:04.368 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:66 -    ✅ 100 jobs collected
+2026-03-07 09:12:04.369 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:28 - 🔍 Scraping Naukri for city: Bangalore
+2026-03-07 09:12:18.571 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:66 -    ✅ 100 jobs collected
+2026-03-07 09:12:18.572 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:28 - 🔍 Scraping Naukri for city: Pune
+2026-03-07 09:12:33.147 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:66 -    ✅ 100 jobs collected
+2026-03-07 09:12:33.148 | INFO     | scrapers.naukri_scraper:scrape_naukri_apify:72 - 
+📊 Total jobs scraped: 400
+2026-03-07 09:12:33.159 | INFO     | scrapers.naukri_scraper:save_jobs_to_json:86 - 💾 Saved raw jobs → data/raw/naukri_jobs_20260307_034233.json
+2026-03-07 09:12:33.225 | INFO     | scrapers.naukri_scraper:save_jobs_to_db:122 - 💾 400 jobs saved to database
+2026-03-07 09:12:33.226 | SUCCESS  | __main__:step_scrape_naukri:71 -   ✅ Naukri: 400 scraped, 400 new | 60s
+2026-03-07 09:12:33.227 | INFO     | __main__:step_compute_vulnerability_index:136 - 🧮 Step 3: Computing Vulnerability Index...
+2026-03-07 09:12:34.267 | SUCCESS  | __main__:step_compute_vulnerability_index:155 -   ✅ Vulnerability Index computed from 31030 jobs
+2026-03-07 09:12:34.332 | INFO     | __main__:step_compute_skill_snapshots:173 - 📊 Step 4: Computing skill snapshots...
+2026-03-07 09:12:35.822 | SUCCESS  | __main__:step_compute_skill_snapshots:213 -   ✅ 46 skill snapshots saved
